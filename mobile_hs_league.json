@@ -1,0 +1,194 @@
+{
+  "version": 36,
+  "gameAttributes": {
+    "leagueName": "Mobile County High School League"
+  },
+  "conferences": [
+    { "cid": 0, "name": "Mobile Metro Conference" },
+    { "cid": 1, "name": "Mobile Coastal Conference" }
+  ],
+  "divisions": [
+    { "did": 0, "cid": 0, "name": "Class 7A Division" },
+    { "did": 1, "cid": 0, "name": "Class 6A Division" },
+    { "did": 2, "cid": 1, "name": "West Bay Division" },
+    { "did": 3, "cid": 1, "name": "Eastern & Private Division" }
+  ],
+  "teams": [
+    {
+      "tid": 0,
+      "cid": 0,
+      "did": 0,
+      "city": "Mobile",
+      "name": "Baker Hornets",
+      "abbrev": "BAK",
+      "pop": 2.5,
+      "stadiumCapacity": 8000,
+      "colors": ["#002B66", "#CC0000", "#FFFFFF"]
+    },
+    {
+      "tid": 1,
+      "cid": 0,
+      "did": 0,
+      "city": "Mobile",
+      "name": "Davidson Warriors",
+      "abbrev": "DAV",
+      "pop": 2.1,
+      "stadiumCapacity": 6000,
+      "colors": ["#000000", "#CC0000", "#FFFFFF"]
+    },
+    {
+      "tid": 2,
+      "cid": 0,
+      "did": 0,
+      "city": "Mobile",
+      "name": "Murphy Panthers",
+      "abbrev": "MUR",
+      "pop": 2.0,
+      "stadiumCapacity": 7500,
+      "colors": ["#002147", "#D4AF37", "#FFFFFF"]
+    },
+    {
+      "tid": 3,
+      "cid": 0,
+      "did": 0,
+      "city": "Mobile",
+      "name": "MGM Vikings",
+      "abbrev": "MGM",
+      "pop": 2.3,
+      "stadiumCapacity": 7000,
+      "colors": ["#003366", "#FFCC00", "#FFFFFF"]
+    },
+    {
+      "tid": 4,
+      "cid": 0,
+      "did": 1,
+      "city": "Mobile",
+      "name": "Blount Leopards",
+      "abbrev": "BLN",
+      "pop": 1.9,
+      "stadiumCapacity": 6000,
+      "colors": ["#000000", "#D4AF37", "#FFFFFF"]
+    },
+    {
+      "tid": 5,
+      "cid": 0,
+      "did": 1,
+      "city": "Mobile",
+      "name": "Shaw Golden Bears",
+      "abbrev": "SHA",
+      "pop": 1.8,
+      "stadiumCapacity": 5500,
+      "colors": ["#002B66", "#FFCC00", "#FFFFFF"]
+    },
+    {
+      "tid": 6,
+      "cid": 0,
+      "did": 1,
+      "city": "Mobile",
+      "name": "BC Rain Red Raiders",
+      "abbrev": "BCR",
+      "pop": 1.5,
+      "stadiumCapacity": 5000,
+      "colors": ["#CC0000", "#000000", "#FFFFFF"]
+    },
+    {
+      "tid": 7,
+      "cid": 0,
+      "did": 1,
+      "city": "Mobile",
+      "name": "LeFlore Rattlers",
+      "abbrev": "LEF",
+      "pop": 1.6,
+      "stadiumCapacity": 5000,
+      "colors": ["#006633", "#FFCC00", "#FFFFFF"]
+    },
+    {
+      "tid": 8,
+      "cid": 1,
+      "did": 2,
+      "city": "Saraland",
+      "name": "Saraland Spartans",
+      "abbrev": "SAR",
+      "pop": 2.2,
+      "stadiumCapacity": 8500,
+      "colors": ["#000000", "#CC0000", "#FFFFFF"]
+    },
+    {
+      "tid": 9,
+      "cid": 1,
+      "did": 2,
+      "city": "Satsuma",
+      "name": "Satsuma Gators",
+      "abbrev": "SAT",
+      "pop": 1.4,
+      "stadiumCapacity": 4500,
+      "colors": ["#000099", "#FF6600", "#FFFFFF"]
+    },
+    {
+      "tid": 10,
+      "cid": 1,
+      "did": 2,
+      "city": "Chickasaw",
+      "name": "Chickasaw Chieftains",
+      "abbrev": "CHK",
+      "pop": 1.1,
+      "stadiumCapacity": 3500,
+      "colors": ["#800000", "#D4AF37", "#FFFFFF"]
+    },
+    {
+      "tid": 11,
+      "cid": 1,
+      "did": 2,
+      "city": "Citronelle",
+      "name": "Citronelle Wildcats",
+      "abbrev": "CIT",
+      "pop": 1.2,
+      "stadiumCapacity": 4000,
+      "colors": ["#002B66", "#CC0000", "#FFFFFF"]
+    },
+    {
+      "tid": 12,
+      "cid": 1,
+      "did": 3,
+      "city": "Mobile",
+      "name": "UMS-Wright Bulldogs",
+      "abbrev": "UMS",
+      "pop": 1.8,
+      "stadiumCapacity": 6000,
+      "colors": ["#002147", "#CC0000", "#FFFFFF"]
+    },
+    {
+      "tid": 13,
+      "cid": 1,
+      "did": 3,
+      "city": "Mobile",
+      "name": "McGill-Toolen Yellow Jackets",
+      "abbrev": "MCT",
+      "pop": 2.0,
+      "stadiumCapacity": 7500,
+      "colors": ["#000000", "#FFCC00", "#FFFFFF"]
+    },
+    {
+      "tid": 14,
+      "cid": 1,
+      "did": 3,
+      "city": "Mobile",
+      "name": "St. Paul's Saints",
+      "abbrev": "STP",
+      "pop": 1.7,
+      "stadiumCapacity": 5500,
+      "colors": ["#002147", "#D4AF37", "#FFFFFF"]
+    },
+    {
+      "tid": 15,
+      "cid": 1,
+      "did": 3,
+      "city": "Mobile",
+      "name": "Mobile Christian Leopards",
+      "abbrev": "MCS",
+      "pop": 1.3,
+      "stadiumCapacity": 4000,
+      "colors": ["#000000", "#CC0000", "#FFFFFF"]
+    }
+  ]
+}
